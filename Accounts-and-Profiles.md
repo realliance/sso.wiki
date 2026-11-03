@@ -23,7 +23,7 @@ box applies it a few minutes after a PR merges. Usernames are permanent.
 ## What people can do on their account page
 
 - Name, email (re-verified on change), **pronouns** (optional), password, MFA, recovery codes.
-- **Link GitHub** (Linked accounts — being set up): proves their GitHub username for Realliance tools such as the
+- **Link GitHub** (Linked accounts): proves their GitHub username for Realliance tools such as the
   forge's GitHub mirroring. It is link-only — never a way to sign in.
 - **Applications** lists the Realliance apps they can use, with links (e.g. the forge).
 
